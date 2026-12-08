@@ -1,0 +1,1 @@
+{ "name": "momajayempire", "version": "3.0.0", "private": true, "scripts": { "start": "node server/server.js", "export": "node server/export.js" }, "engines": { "node": ">=18" } }

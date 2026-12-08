@@ -1,0 +1,176 @@
+{
+ "products": [
+  {
+   "id": "p1",
+   "name": "Nile Special Premium Beer",
+   "category": "Beer",
+   "image": "nile",
+   "imgPos": "center 40%",
+   "description": "Award-winning premium lager. Crisp, refreshing and perfect for celebrations. 500ml bottle, 5.6% ABV.",
+   "featured": true,
+   "bestSeller": true,
+   "newArrival": false
+  },
+  {
+   "id": "p2",
+   "name": "Carling Black Label",
+   "category": "Beer",
+   "image": "carling",
+   "imgPos": "center 50%",
+   "description": "International award-winning lager. Bold flavour and smooth finish. Ideal for parties and gatherings.",
+   "featured": true,
+   "bestSeller": true,
+   "newArrival": false
+  },
+  {
+   "id": "p3",
+   "name": "Champagne Brut Reserve",
+   "category": "Sparkling",
+   "image": "restaurant",
+   "imgPos": "30% 40%",
+   "description": "Elegant French-style sparkling wine. Perfect for toasts, weddings and luxury occasions.",
+   "featured": true,
+   "bestSeller": false,
+   "newArrival": true
+  },
+  {
+   "id": "p4",
+   "name": "Premium Red Wine Selection",
+   "category": "Wine",
+   "image": "restaurant",
+   "imgPos": "75% 60%",
+   "description": "Carefully curated full-bodied red. Notes of dark fruit and oak. Excellent with fine dining.",
+   "featured": true,
+   "bestSeller": false,
+   "newArrival": false
+  },
+  {
+   "id": "p5",
+   "name": "Artisan Craft Gin",
+   "category": "Spirits",
+   "image": "gold",
+   "imgPos": "center 45%",
+   "description": "Small-batch botanical gin. Perfect for signature cocktails at your next event.",
+   "featured": false,
+   "bestSeller": true,
+   "newArrival": true
+  },
+  {
+   "id": "p6",
+   "name": "Luxury Whisky Collection",
+   "category": "Spirits",
+   "image": "carling",
+   "imgPos": "20% 50%",
+   "description": "Aged single malt. Smooth, complex and ideal for sophisticated celebrations.",
+   "featured": false,
+   "bestSeller": false,
+   "newArrival": false
+  },
+  {
+   "id": "p7",
+   "name": "Rosé Sparkling",
+   "category": "Sparkling",
+   "image": "rose",
+   "imgPos": "center 50%",
+   "description": "Delicate pink sparkling wine. Fresh berries and elegant finish. Wedding favourite.",
+   "featured": true,
+   "bestSeller": false,
+   "newArrival": true
+  },
+  {
+   "id": "p8",
+   "name": "Premium Soft Drink Assortment",
+   "category": "Non-Alcoholic",
+   "image": "nile",
+   "imgPos": "80% 50%",
+   "description": "Selection of premium mixers, juices and non-alcoholic options for inclusive celebrations.",
+   "featured": false,
+   "bestSeller": false,
+   "newArrival": false
+  }
+ ],
+ "packages": [
+  {
+   "id": "pkg1",
+   "name": "Basic",
+   "full": "Basic Event Package",
+   "popular": false,
+   "description": "Perfect for intimate gatherings and smaller celebrations.",
+   "includes": [
+    "Initial consultation",
+    "Basic décor package",
+    "Day-of coordination (4hrs)",
+    "Timeline creation",
+    "Up to 50 guests"
+   ]
+  },
+  {
+   "id": "pkg2",
+   "name": "Standard",
+   "full": "Standard Event Package",
+   "popular": false,
+   "description": "Ideal for birthdays, anniversaries and mid-size events.",
+   "includes": [
+    "Full planning support",
+    "Premium décor & florals",
+    "Vendor coordination",
+    "Rehearsal support",
+    "Up to 100 guests"
+   ]
+  },
+  {
+   "id": "pkg3",
+   "name": "Premium",
+   "full": "Premium Event Package",
+   "popular": true,
+   "description": "Our most popular choice for weddings and important milestones.",
+   "includes": [
+    "Complete event design",
+    "Luxury styling & lighting",
+    "Full coordination team",
+    "Custom stationery",
+    "Priority vendor access",
+    "Up to 200 guests"
+   ]
+  },
+  {
+   "id": "pkg4",
+   "name": "Luxury Bespoke",
+   "full": "Luxury Bespoke Package",
+   "popular": false,
+   "description": "White-glove service with unlimited customization and destination capability.",
+   "includes": [
+    "Fully bespoke experience",
+    "Destination capability",
+    "Dedicated event director",
+    "Unlimited guests",
+    "Everything included + more"
+   ]
+  }
+ ],
+ "eventTypes": [
+  "Wedding",
+  "Birthday",
+  "Corporate Event",
+  "Anniversary",
+  "Graduation",
+  "Surprise Celebration",
+  "Private Party",
+  "Outdoor Event",
+  "Other"
+ ],
+ "servicesNeeded": [
+  "Full event planning",
+  "Décor & venue styling",
+  "Florals & lighting",
+  "Day-of coordination",
+  "Vendor coordination",
+  "Premium drinks",
+  "Custom stationery"
+ ],
+ "venueOptions": [
+  "I already have a venue",
+  "I need help with the venue",
+  "Not sure yet"
+ ]
+}
